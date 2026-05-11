@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.LingyanghetongDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.LingyanghetongEntity" id="lingyanghetongMap">
+        <result property="lingyangbianhao" column="lingyangbianhao"/>
+        <result property="chongwumingcheng" column="chongwumingcheng"/>
+        <result property="chongwuzhonglei" column="chongwuzhonglei"/>
+        <result property="jiuzhuzhanghao" column="jiuzhuzhanghao"/>
+        <result property="xingbie" column="xingbie"/>
+        <result property="tupian" column="tupian"/>
+        <result property="xingqing" column="xingqing"/>
+        <result property="zhanghao" column="zhanghao"/>
+        <result property="xingming" column="xingming"/>
+        <result property="shouji" column="shouji"/>
+        <result property="lingyanghetong" column="lingyanghetong"/>
+        <result property="dianziqianming" column="dianziqianming"/>
+        <result property="dengjishijian" column="dengjishijian"/>
+        <result property="crossuserid" column="crossuserid"/>
+        <result property="crossrefid" column="crossrefid"/>
+        <result property="sfsh" column="sfsh"/>
+        <result property="shhf" column="shhf"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.LingyanghetongVO" >
+		SELECT * FROM lingyanghetong  lingyanghetong         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.LingyanghetongVO" >
+		SELECT  lingyanghetong.* FROM lingyanghetong  lingyanghetong 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.LingyanghetongView" >
+
+		SELECT  lingyanghetong.* FROM lingyanghetong  lingyanghetong 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.LingyanghetongView" >
+		SELECT * FROM lingyanghetong  lingyanghetong <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

@@ -1,0 +1,28 @@
+.center-page {
+  width: 100%;
+  padding:0 0 20px;
+  font-size:16px;
+} 
+.center-page .center-page-inner {
+    width: 100%;
+    margin: 0 auto;
+    padding:0 10%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+.center-page .center-page-inner .left {
+    flex: none;
+    width: 250px;
+    margin-right: 50px;
+  }
+
+.center-page .center-page-inner .right {
+    flex: 1;
+  }
+
+.friendchat-view .item .right .el-button--small {
+    float: right;
+    margin: 50px 0 0;
+}

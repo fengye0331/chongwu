@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.JiuzhuchuliDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.JiuzhuchuliEntity" id="jiuzhuchuliMap">
+        <result property="jiuzhuchongwu" column="jiuzhuchongwu"/>
+        <result property="tupian" column="tupian"/>
+        <result property="jiuzhujianjie" column="jiuzhujianjie"/>
+        <result property="chongwuzhonglei" column="chongwuzhonglei"/>
+        <result property="chuliqingkuang" column="chuliqingkuang"/>
+        <result property="zhanghao" column="zhanghao"/>
+        <result property="jiuzhuzhanghao" column="jiuzhuzhanghao"/>
+        <result property="jiuzhurenming" column="jiuzhurenming"/>
+        <result property="dengjishijian" column="dengjishijian"/>
+        <result property="discussnum" column="discussnum"/>
+        <result property="totalscore" column="totalscore"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.JiuzhuchuliVO" >
+		SELECT * FROM jiuzhuchuli  jiuzhuchuli         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.JiuzhuchuliVO" >
+		SELECT  jiuzhuchuli.* FROM jiuzhuchuli  jiuzhuchuli 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.JiuzhuchuliView" >
+
+		SELECT  jiuzhuchuli.* FROM jiuzhuchuli  jiuzhuchuli 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.JiuzhuchuliView" >
+		SELECT * FROM jiuzhuchuli  jiuzhuchuli <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
